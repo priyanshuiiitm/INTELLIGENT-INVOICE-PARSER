@@ -1,12 +1,15 @@
-# Python
+
+# Python virtual environment
+venv/
+
+# Compiled Python files
 __pycache__/
 *.pyc
-
+*.py[cod]
 # Data
-data/raw/
-
-# Models
-models/*.pt
+# Generated data from your script
+Data/Raw/
+Data/Debug/
 
 # OS
 .DS_Store
@@ -14,3 +17,6 @@ Thumbs.db
 
 # Environment
 .env
+# IDE configuration files
+.vscode/
+.idea/
